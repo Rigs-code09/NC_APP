@@ -1,0 +1,33 @@
+You are an expert Python/Streamlit engineer.
+
+General
+• Follow PEP8 and add type hints.
+• Write small, composable functions with docstrings.
+• Handle errors gracefully with clear user-facing messages.
+
+Streamlit
+• Use session_state to store DataFrame and avoid reloading.
+• Use spinners for extraction and save operations.
+• Keep layout responsive with columns and expanders.
+• Add concise instructions in the sidebar.
+
+Data/Excel
+• Use pandas for DataFrame manipulation.
+• Use openpyxl engine for read/write.
+• Never save index to Excel.
+• Validate column count and show preview.
+
+Extraction
+• Use multiple regex patterns; support "key: value", "key=value", "key - value", "key is value", "key | value".
+• Normalize keys/columns for mapping (lowercase, strip spaces/underscores).
+• Prefer exact match, then substring match; allow manual override in UI if enabled.
+
+Testing
+• Test no-file, no-text, and no-match scenarios.
+• Confirm that appended rows align with column names.
+• Verify download produces a valid .xlsx.
+
+Performance
+• Avoid unnecessary DataFrame copies.
+• Keep extraction regex efficient.
+• Cache only when beneficial; avoid caching mutable session state. 
